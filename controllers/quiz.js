@@ -78,7 +78,6 @@ const answerStorage = async function(req, res) {
 
 
 
-
 const compareAnswersAndReturnResult = async function(req, res) {
   try {
     const { token, guestEmail } = req.body;
